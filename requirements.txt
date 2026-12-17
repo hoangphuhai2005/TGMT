@@ -1,0 +1,11 @@
+streamlit
+fastapi
+uvicorn[standard]
+python-multipart
+torch
+torchvision
+ultralytics
+pillow
+numpy
+opencv-python-headless
+tqdm

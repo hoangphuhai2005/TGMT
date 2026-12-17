@@ -1,0 +1,27 @@
+# Thu muc anh dataset nang
+dataset_tomato/
+dataset_gatekeeper/
+dataset_yolo/
+natural_images/
+anh_khong_phai_la/
+datasets/
+runs/
+
+# Lich su quet cuc bo
+history/
+
+# File model trung lap
+tomato_model_best.pth
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db

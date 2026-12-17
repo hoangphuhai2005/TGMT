@@ -1,0 +1,65 @@
+{
+  "plant_name": "Cà chua (Tomato)",
+  "classes": [
+    {
+      "id": "Tomato___Bacterial_spot",
+      "name": "Bệnh Đốm vi khuẩn (Bacterial Spot)",
+      "healthy": false,
+      "advice": "Cắt bỏ lá bệnh đem tiêu hủy, tránh tưới nước trực tiếp lên lá vào chiều tối, có thể phun thuốc gốc đồng phòng lây lan."
+    },
+    {
+      "id": "Tomato___Early_blight",
+      "name": "Bệnh Đốm lá sớm (Early Blight)",
+      "healthy": false,
+      "advice": "Tỉa bớt lá già sát gốc để thông thoáng, phun thuốc phòng trừ nấm (như Mancozeb hoặc thuốc gốc đồng)."
+    },
+    {
+      "id": "Tomato___Late_blight",
+      "name": "Bệnh Mốc sương / Đốm lá muộn (Late Blight)",
+      "healthy": false,
+      "advice": "Bệnh lây lan rất nhanh khi trời ẩm. Cần cách ly/loại bỏ lá nhiễm nặng và xử lý thuốc đặc trị nấm sương kịp thời."
+    },
+    {
+      "id": "Tomato___Leaf_Mold",
+      "name": "Bệnh Mốc lá (Leaf Mold)",
+      "healthy": false,
+      "advice": "Giảm độ ẩm trong vườn/nhà màng, tăng thông gió và ngắt bỏ các lá có lớp mốc ở mặt dưới."
+    },
+    {
+      "id": "Tomato___Septoria_leaf_spot",
+      "name": "Bệnh Đốm lá Septoria",
+      "healthy": false,
+      "advice": "Ngắt bỏ lá bệnh, hạn chế làm bắn đất lên lá khi tưới, giữ vườn sạch cỏ dại và tàn dư thực vật."
+    },
+    {
+      "id": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "name": "Cây bị Nhện đỏ hai chấm gây hại",
+      "healthy": false,
+      "advice": "Kiểm tra kỹ mặt dưới lá; tăng độ ẩm nhẹ hoặc dùng thuốc/dầu khoáng sinh học đặc trị nhện đỏ."
+    },
+    {
+      "id": "Tomato___Target_Spot",
+      "name": "Bệnh Đốm vòng / Đốm mắt cua (Target Spot)",
+      "healthy": false,
+      "advice": "Tỉa cành thông thoáng, thu gom lá rụng bị bệnh và luân phiên sử dụng thuốc trừ nấm phù hợp."
+    },
+    {
+      "id": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "name": "Bệnh Xoăn vàng lá do Virus",
+      "healthy": false,
+      "advice": "Virus chưa có thuốc chữa đặc hiệu; cần nhổ bỏ cây nhiễm nặng để tránh lây lan và kiểm soát bọ phấn trắng truyền bệnh."
+    },
+    {
+      "id": "Tomato___Tomato_mosaic_virus",
+      "name": "Bệnh Khảm lá do Virus (Mosaic Virus)",
+      "healthy": false,
+      "advice": "Loại bỏ cây bị nhiễm, rửa tay bằng xà phòng và khử trùng dụng cụ cắt tỉa để tránh lây cơ học sang cây khỏe."
+    },
+    {
+      "id": "Tomato___healthy",
+      "name": "Lá cà chua Khỏe mạnh",
+      "healthy": true,
+      "advice": "Cây đang phát triển tốt, tiếp tục duy trì chế độ tưới nước và bón phân cân đối."
+    }
+  ]
+}

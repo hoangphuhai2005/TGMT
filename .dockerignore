@@ -1,0 +1,11 @@
+dataset_tomato
+dataset_gatekeeper
+dataset_yolo
+natural_images
+datasets
+runs
+history
+tomato_model_best.pth
+frontend/node_modules
+frontend/dist
+__pycache__
